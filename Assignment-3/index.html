@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IIT Delhi - College Admission</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Header with College Name, Logo and Navigation Links -->
+    <div class="header">
+      <div class="brand">
+        <div class="logo-circle">IITD</div>
+        <div>
+          <div class="college-name">IIT Delhi</div>
+          <div class="college-tagline">Indian Institute of Technology Delhi</div>
+        </div>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#admission">Admission</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Welcome Banner Section -->
+    <div id="home">
+      <div class="hero-content">
+        <h1>Welcome to IIT Delhi</h1>
+        <p>
+          Build your future at Indian Institute of Technology Delhi with
+          world-class engineering education, distinguished faculty, and
+          excellence in science, technology, and research.
+        </p>
+        <a href="#admission" class="btn-apply">Apply for Admission</a>
+      </div>
+    </div>
+
+    <!-- Courses Section -->
+    <div id="courses">
+      <div class="section-heading">
+        <h2>Our Courses</h2>
+        <p>Explore undergraduate, postgraduate, and doctoral programmes at IIT Delhi.</p>
+      </div>
+
+      <div class="course-container">
+        <div class="course-card">
+          <div class="course-icon">&#128187;</div>
+          <h3>Undergraduate (B.Tech / B.Des)</h3>
+          <p>
+            Four-year B.Tech, B.Des, B.S. and Dual Degree programmes admitted
+            through JEE (Advanced) and UCEED across engineering and design.
+          </p>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">&#127891;</div>
+          <h3>Postgraduate (M.Tech / M.Sc / MBA)</h3>
+          <p>
+            Specialized master's programmes including M.Tech, M.Sc, M.Des, MBA
+            and MPP admitted through GATE, JAM, CEED and CAT.
+          </p>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">&#128218;</div>
+          <h3>Doctoral (Ph.D. / M.S. Research)</h3>
+          <p>
+            Research-intensive Ph.D. and M.S. (Research) programmes driving
+            innovation across engineering, sciences, humanities and management.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Admission Enquiry Form Section -->
+    <div id="admission">
+      <div class="section-heading">
+        <h2>Admission Enquiry</h2>
+        <p>Fill out the form below to enquire about admissions.</p>
+      </div>
+
+      <div class="form-card">
+        <form>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input
+              type="text"
+              id="name"
+              placeholder="Enter your full name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              placeholder="Enter your phone number"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="course">Select Course</label>
+            <select id="course" required>
+              <option value="">-- Select a Course --</option>
+              <option value="ug">B.Tech / B.Des (Undergraduate)</option>
+              <option value="pg">M.Tech / M.Sc / MBA (Postgraduate)</option>
+              <option value="phd">Ph.D. / M.S. (Research)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="address">Address</label>
+            <textarea
+              id="address"
+              rows="3"
+              placeholder="Enter your address"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Submit Enquiry</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Footer Section -->
+    <div id="contact">
+      <div class="footer-title">Indian Institute of Technology Delhi</div>
+      <p class="footer-info">Address: Hauz Khas, New Delhi - 110016, India</p>
+      <p class="footer-info">Email: info@iitd.ac.in | Admissions: infoacad@admin.iitd.ac.in</p>
+      <p class="footer-info">Phone: +91-11-2659-7135 | Website: www.iitd.ac.in</p>
+
+      <hr class="footer-divider" />
+      <p class="footer-copy">
+        &copy; 2026 Indian Institute of Technology Delhi. All Rights Reserved.
+      </p>
+    </div>
+  </body>
+</html>

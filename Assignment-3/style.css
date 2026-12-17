@@ -1,0 +1,261 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+  background-color: #f4f7fb;
+}
+
+/* Header & Navigation */
+.header {
+  background-color: #0f2c59;
+  color: #ffffff;
+  padding: 14px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-circle {
+  width: 44px;
+  height: 44px;
+  background-color: #f4b400;
+  color: #0f2c59;
+  font-weight: bold;
+  font-size: 13px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.college-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.college-tagline {
+  font-size: 11px;
+  color: #cbd5e1;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: #f4b400;
+}
+
+/* Welcome Banner Section */
+#home {
+  background-color: #1b365d;
+  background-image: linear-gradient(rgba(15, 35, 65, 0.72), rgba(15, 35, 65, 0.72)),
+    url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 110px 20px;
+}
+
+.hero-content {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  font-size: 38px;
+  margin-bottom: 14px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  color: #e2e8f0;
+  margin-bottom: 26px;
+  line-height: 1.5;
+}
+
+.btn-apply {
+  display: inline-block;
+  background-color: #f4b400;
+  color: #0f2c59;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.btn-apply:hover {
+  background-color: #dca200;
+}
+
+/* Common Section Heading */
+.section-heading {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.section-heading h2 {
+  font-size: 28px;
+  color: #0f2c59;
+  margin-bottom: 8px;
+}
+
+.section-heading p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Courses Section */
+#courses {
+  padding: 60px 40px;
+  background-color: #f4f7fb;
+}
+
+.course-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.course-card {
+  background-color: #ffffff;
+  width: 320px;
+  padding: 30px 24px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.course-icon {
+  font-size: 36px;
+  margin-bottom: 14px;
+}
+
+.course-card h3 {
+  font-size: 18px;
+  color: #0f2c59;
+  margin-bottom: 10px;
+}
+
+.course-card p {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+/* Admission Enquiry Section */
+#admission {
+  padding: 60px 20px;
+  background-color: #e9eff7;
+}
+
+.form-card {
+  background-color: #ffffff;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: #0f2c59;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: #0f2c59;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #163b75;
+}
+
+/* Footer */
+#contact {
+  background-color: #0f2c59;
+  color: #ffffff;
+  text-align: center;
+  padding: 32px 20px;
+}
+
+.footer-title {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.footer-info {
+  font-size: 13px;
+  color: #cbd5e1;
+  margin-bottom: 4px;
+}
+
+.footer-divider {
+  border: none;
+  border-top: 1px solid #26487d;
+  margin: 18px auto;
+  max-width: 900px;
+}
+
+.footer-copy {
+  font-size: 12px;
+  color: #94a3b8;
+}
